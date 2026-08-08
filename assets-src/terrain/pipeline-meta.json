@@ -1,0 +1,34 @@
+{
+  "generator": "built-in image_gen",
+  "art_style": "pixel_art",
+  "raw_atlas": {
+    "path": "assets-src/terrain/raw-atlas.png",
+    "width": 2172,
+    "height": 724,
+    "pixel_format": "24bpp RGB",
+    "order": ["grass", "forest", "stone"]
+  },
+  "processing": {
+    "crop_cells": [
+      {"name": "grass", "x": 0, "y": 0, "width": 724, "height": 724},
+      {"name": "forest", "x": 724, "y": 0, "width": 724, "height": 724},
+      {"name": "stone", "x": 1448, "y": 0, "width": 724, "height": 724}
+    ],
+    "resize": "nearest-neighbor to 32x32",
+    "palette": "deterministic weighted k-means, maximum 32 RGB colors per tile",
+    "alpha": "none; 24bpp RGB PNG, fully opaque"
+  },
+  "qc": {
+    "preview": "assets-src/terrain/qc-preview.png",
+    "mean_luminance_0_255": {
+      "grass": 104.1,
+      "forest": 52.1,
+      "stone": 82.0
+    },
+    "alpha_range": {
+      "grass": [255, 255],
+      "forest": [255, 255],
+      "stone": [255, 255]
+    }
+  }
+}

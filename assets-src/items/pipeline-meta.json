@@ -1,0 +1,138 @@
+{
+  "target": "asset",
+  "mode": "sheet",
+  "prompt": "",
+  "role": "",
+  "input": "assets-src\\items\\raw-atlas.png",
+  "threshold": 100,
+  "edge_threshold": 150,
+  "duration": 200,
+  "rows": 1,
+  "cols": 3,
+  "cell_size": 32,
+  "fit_scale": 0.7,
+  "trim_border": 4,
+  "edge_clean_depth": 3,
+  "align": "center",
+  "shared_scale": true,
+  "component_mode": "largest",
+  "component_padding": 0,
+  "min_component_area": 4,
+  "edge_touch_margin": 0,
+  "frame_labels": [
+    "sheet-1",
+    "sheet-2",
+    "sheet-3"
+  ],
+  "frames": [
+    {
+      "grid": [
+        0,
+        0
+      ],
+      "source_box": [
+        0,
+        0,
+        724,
+        724
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 200270,
+      "selected_component_bbox": [
+        106,
+        97,
+        657,
+        631
+      ],
+      "crop_bbox": [
+        106,
+        97,
+        657,
+        631
+      ],
+      "edge_touch": false,
+      "output_size": [
+        21,
+        20
+      ],
+      "paste_position": [
+        5,
+        6
+      ]
+    },
+    {
+      "grid": [
+        0,
+        1
+      ],
+      "source_box": [
+        724,
+        0,
+        1448,
+        724
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 199871,
+      "selected_component_bbox": [
+        66,
+        125,
+        645,
+        610
+      ],
+      "crop_bbox": [
+        66,
+        125,
+        645,
+        610
+      ],
+      "edge_touch": false,
+      "output_size": [
+        22,
+        18
+      ],
+      "paste_position": [
+        5,
+        7
+      ]
+    },
+    {
+      "grid": [
+        0,
+        2
+      ],
+      "source_box": [
+        1448,
+        0,
+        2172,
+        724
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 202488,
+      "selected_component_bbox": [
+        65,
+        68,
+        606,
+        625
+      ],
+      "crop_bbox": [
+        65,
+        68,
+        606,
+        625
+      ],
+      "edge_touch": false,
+      "output_size": [
+        20,
+        21
+      ],
+      "paste_position": [
+        6,
+        5
+      ]
+    }
+  ],
+  "edge_touch_frames": []
+}

@@ -1,0 +1,59 @@
+{
+  "target": "asset",
+  "mode": "phase2-building",
+  "prompt": "",
+  "role": "",
+  "input": "assets-src\\phase2\\mana-conduit\\raw.png",
+  "threshold": 100,
+  "edge_threshold": 150,
+  "duration": 200,
+  "rows": 1,
+  "cols": 1,
+  "cell_size": 32,
+  "fit_scale": 0.94,
+  "trim_border": 4,
+  "edge_clean_depth": 3,
+  "align": "center",
+  "shared_scale": true,
+  "component_mode": "all",
+  "component_padding": 0,
+  "min_component_area": 4,
+  "edge_touch_margin": 0,
+  "frame_labels": [
+    "mana-conduit-1"
+  ],
+  "frames": [
+    {
+      "grid": [
+        0,
+        0
+      ],
+      "source_box": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        126,
+        124,
+        1120,
+        1124
+      ],
+      "edge_touch": false,
+      "output_size": [
+        29,
+        30
+      ],
+      "paste_position": [
+        1,
+        1
+      ]
+    }
+  ],
+  "edge_touch_frames": []
+}

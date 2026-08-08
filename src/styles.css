@@ -1,0 +1,150 @@
+:root {
+  color: #e7ebf0;
+  background: #0d1014;
+  font-family: system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+}
+
+#app-shell {
+  display: grid;
+  min-height: 100vh;
+  grid-template-rows: 1fr auto;
+}
+
+#pixi-root {
+  min-height: 0;
+  overflow: hidden;
+}
+
+#pixi-root canvas {
+  display: block;
+}
+
+#react-root {
+  padding: 0.6rem 0.9rem;
+  background: #171b21;
+}
+
+.game-ui {
+  display: grid;
+  grid-template-columns: auto auto auto minmax(20rem, 1fr);
+  align-items: start;
+  gap: 0.7rem 1.25rem;
+}
+
+button, select {
+  color: inherit;
+  background: #252c35;
+  border: 1px solid #4a5663;
+  border-radius: 3px;
+  font: inherit;
+}
+
+button {
+  padding: 0.35rem 0.55rem;
+  cursor: pointer;
+}
+
+button:hover, button.selected {
+  background: #37526b;
+  border-color: #8bb7dd;
+}
+
+button:disabled {
+  cursor: wait;
+  opacity: 0.55;
+}
+
+.tool-panel, .colonist-tabs, .resource-panel, .time-save-panel,
+.speed-controls, .save-controls {
+  display: flex;
+  gap: 0.35rem;
+  flex-wrap: wrap;
+}
+
+.time-save-panel {
+  align-items: center;
+}
+
+.tick-counter {
+  min-width: 5.5rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.persistence-status, .persistence-error {
+  font-size: 0.85rem;
+}
+
+.persistence-error {
+  color: #ff9c9c;
+}
+
+.resource-panel {
+  min-height: 2rem;
+}
+
+.resource-total, .need-meter {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.resource-total img, .need-meter img, .priority-panel img {
+  width: 20px;
+  height: 20px;
+  image-rendering: pixelated;
+}
+
+.resource-total strong {
+  min-width: 2ch;
+  text-align: right;
+}
+
+.colonist-panel {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(9rem, auto) minmax(16rem, 1fr) minmax(18rem, 1fr);
+  gap: 0.8rem 1.25rem;
+  align-items: start;
+}
+
+.colonist-tabs {
+  grid-row: span 2;
+  flex-direction: column;
+}
+
+.colonist-summary h2, .priority-panel h2 {
+  font-size: 0.95rem;
+  margin: 0 0 0.35rem;
+}
+
+.colonist-activity {
+  margin: 0 0 0.35rem;
+  color: #c8d5e1;
+  font-size: 0.9rem;
+}
+
+.need-meter {
+  display: grid;
+  grid-template-columns: 20px 2.5rem minmax(6rem, 1fr) 2.25rem;
+  margin: 0.2rem 0;
+}
+
+.need-meter meter { width: 100%; }
+.need-meter output { text-align: right; }
+
+.priority-panel table { border-collapse: collapse; width: 100%; }
+.priority-panel th, .priority-panel td { padding: 0.15rem 0.3rem; text-align: left; }
+.priority-panel th[scope='row'] { font-weight: normal; }
+.priority-panel select { width: 100%; padding: 0.2rem; }
+
+.control-hint, .empty-panel { margin: 0; color: #aeb9c5; font-size: 0.85rem; }
+.control-hint { grid-column: 1 / -1; }
+
+@media (max-width: 720px) {
+  .game-ui, .colonist-panel { grid-template-columns: 1fr; }
+  .colonist-tabs { grid-row: auto; flex-direction: row; }
+}

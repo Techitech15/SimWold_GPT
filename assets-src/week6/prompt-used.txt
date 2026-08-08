@@ -1,0 +1,42 @@
+SimWorld Week 6 sprite prompts
+Generated with built-in image_gen.
+
+=== wall-pair-raw.png ===
+References:
+- public/assets/sprites/terrain/grass.png
+- public/assets/sprites/buildings/bed.png
+- public/assets/sprites/buildings/farm-0.png
+- public/assets/sprites/buildings/storage-marker.png
+- public/assets/sprites/items/stone.png
+
+Create a raw production pixel-art sprite strip for SimWorld, using the reference images just shown only as the visual style reference. Exact layout: one horizontal row with exactly 2 equal square cells, no visible divider, no labels, no text, no UI, and a 100% solid flat #FF00FF magenta background everywhere outside the sprites. Each cell contains one top-down fantasy RPG 1-tile stone masonry wall sprite designed to become exactly 32x32 pixels. The wall uses nearly the full tile but leaves a clear empty margin on all four sides so the final outermost 1-pixel border can remain transparent. Camera is straight top-down with a slight readable top face, not isometric. Crisp intentional pixel clusters, no antialiasing, no blur, no gradients, no dithering noise, maximum 32 colors per sprite, a single-pixel-equivalent very dark charcoal/brown outline, bright warm gray stones with small amber highlights, brighter and more saturated than the terrain references. LEFT CELL: completed stone wall, compact rectangular 1-tile masonry silhouette. RIGHT CELL: blueprint/ghost of the exact same wall with the same outer silhouette, same position, same scale, same stone/block divisions and same bounding box; use a pale cyan-blue luminous outline and sparse translucent-looking blue interior marks so it reads as a construction plan, with much more magenta showing through its interior, but do not change the outer silhouette. Both sprites must be perfectly centered and fully contained, equal size, matching silhouette, and nothing may cross a cell edge. No shadows outside the silhouette, no particles, no decorations, no floor, no scenery.
+
+=== floor-raw.png ===
+References:
+- public/assets/sprites/terrain/grass.png
+- public/assets/sprites/terrain/stone.png
+- public/assets/sprites/buildings/bed.png
+- public/assets/sprites/buildings/farm-0.png
+- public/assets/sprites/items/wood.png
+
+Create one raw production pixel-art sprite for SimWorld, using the reference images just shown only as the visual style reference. One single centered square top-down fantasy RPG floor tile designed to become exactly 32x32 pixels. Show fitted warm honey-brown wooden planks reinforced with a few pale stone corner insets, clearly a constructed floor rather than terrain. Straight top-down view, seamless-looking internal surface but the tile itself must leave a clear empty margin on all four sides so the final outermost 1-pixel border stays transparent and underlying terrain is faintly visible around it. Use almost the whole tile. Crisp intentional pixel clusters, no antialiasing, no blur, no gradients, little or no dithering, maximum 32 colors, single-pixel-equivalent very dark brown outline around the overall tile and selective seams, bright/saturated warm construction colors that stand out from green and gray terrain. Entire sprite fully contained and centered. Background must be 100% solid flat #FF00FF magenta everywhere outside the sprite, no shadow beyond the outline. No text, no labels, no UI, no extra objects, no scenery, no perspective/isometric rotation.
+
+=== door-pair-raw.png ===
+References:
+- public/assets/sprites/terrain/grass.png
+- public/assets/sprites/buildings/bed.png
+- public/assets/sprites/buildings/farm-0.png
+- public/assets/sprites/items/wood.png
+- public/assets/sprites/items/stone.png
+
+Create a raw production pixel-art state strip for one SimWorld fantasy door, using the reference images just shown only as the visual style reference. Exact layout: one horizontal row with exactly 2 equal square cells, no divider, no labels, no text, no UI. Each cell is designed to become exactly 32x32 pixels. Straight top-down RPG view of a one-tile doorway, nearly filling the tile but with a clear empty margin on every side so the final outermost 1-pixel border remains transparent. Crisp intentional pixel clusters, no antialiasing, no blur, no gradients, no noisy dithering, maximum 32 colors per sprite, single-pixel-equivalent dark charcoal/brown outline. Bright honey-orange wood, warm pale stone posts, small brass accents; brighter and more saturated than terrain. LEFT CELL CLOSED: two fixed stone/wood frame posts occupy the far left and far right, with a closed vertical wooden door slab spanning between them, readable plank seams and a tiny brass latch. RIGHT CELL OPEN: the frame posts must be pixel-for-pixel identical in shape, position, scale, color, highlights, and shadow to the left cell; change only the door slab, which is swung open and tucked against the right side as a thin foreshortened plank, leaving a dark open passage in the center. Keep the frame exactly stable between states. Both entire sprites centered, same bounding box, fully contained, nothing crosses cell edges. Background is 100% solid flat #FF00FF magenta everywhere outside the sprites. No cast shadow outside the silhouette, no floor tile, no walls, no scenery, no characters, no isometric diagonal rotation.
+
+=== icons-atlas-raw.png ===
+References:
+- public/assets/sprites/buildings/bed.png
+- public/assets/sprites/items/wood.png
+- public/assets/sprites/items/stone.png
+- public/assets/sprites/items/food.png
+- public/assets/sprites/buildings/storage-marker.png
+
+Create one raw production pixel-art UI icon atlas for SimWorld, using the reference images just shown only as the visual style reference. Exact invisible layout: 4 equal square cells across by 2 equal square cells down (4x2). No visible grid, no borders, no labels, no text, no UI panels. Exactly seven tool/object icons in the first seven cells, reading left-to-right across the top row then left-to-right across the bottom row; the eighth bottom-right cell must remain completely empty flat magenta. Every icon is designed to become a simple, clearly readable 24x24 transparent PNG and must stay inside the central 70% of its cell with generous magenta padding on all four sides, never touching a cell edge. Cell 1: woodcutting, a single diagonal woodsman's axe. Cell 2: mining, a single sturdy pickaxe. Cell 3: farming, a simple ripe golden wheat sheaf with one small green leaf. Cell 4: building, a single carpenter's hammer. Cell 5: hauling, one compact tied wooden cargo crate viewed slightly from above. Cell 6: hunger, a simple pale bowl with an orange spoon or fork beside it. Cell 7: sleep, a compact orange-and-cream bed silhouette with a small blue crescent moon above, grouped as one icon. No people, hands, faces, characters, words, badges, circles, tiles, background plates, or extra symbols. All seven must use one identical unified palette and one identical outline thickness: middle-to-high brightness warm amber/gold/orange, pale cream, a little cyan-blue accent and green only where needed, surrounded by a strong very dark navy-brown single-pixel-equivalent outline so they read on both dark and bright UI backgrounds. Crisp deliberate pixel clusters, extremely simple silhouettes, no antialiasing, no blur, no gradients, no excessive micro-detail, no noisy dithering, maximum 24 colors shared across the atlas. Maintain equal visual weight and consistent scale. Background is 100% solid flat #FF00FF magenta in every unused pixel, including the entire eighth cell.

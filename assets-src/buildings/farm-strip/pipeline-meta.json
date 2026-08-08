@@ -1,0 +1,123 @@
+{
+  "target": "asset",
+  "mode": "farm-growth",
+  "prompt": "",
+  "role": "",
+  "input": "assets-src\\buildings\\farm-strip-raw.png",
+  "threshold": 100,
+  "edge_threshold": 150,
+  "duration": 200,
+  "rows": 1,
+  "cols": 3,
+  "cell_size": 32,
+  "fit_scale": 0.94,
+  "trim_border": 0,
+  "edge_clean_depth": 0,
+  "align": "center",
+  "shared_scale": true,
+  "component_mode": "all",
+  "component_padding": 0,
+  "min_component_area": 1,
+  "edge_touch_margin": 0,
+  "frame_labels": [
+    "farm-1",
+    "farm-2",
+    "farm-3"
+  ],
+  "frames": [
+    {
+      "grid": [
+        0,
+        0
+      ],
+      "source_box": [
+        0,
+        0,
+        724,
+        724
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        162,
+        135,
+        627,
+        586
+      ],
+      "edge_touch": false,
+      "output_size": [
+        30,
+        29
+      ],
+      "paste_position": [
+        1,
+        1
+      ]
+    },
+    {
+      "grid": [
+        0,
+        1
+      ],
+      "source_box": [
+        724,
+        0,
+        1448,
+        724
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        124,
+        135,
+        588,
+        586
+      ],
+      "edge_touch": false,
+      "output_size": [
+        30,
+        29
+      ],
+      "paste_position": [
+        1,
+        1
+      ]
+    },
+    {
+      "grid": [
+        0,
+        2
+      ],
+      "source_box": [
+        1448,
+        0,
+        2172,
+        724
+      ],
+      "component_mode": "all",
+      "component_count": 1,
+      "selected_component_area": null,
+      "selected_component_bbox": null,
+      "crop_bbox": [
+        96,
+        135,
+        560,
+        586
+      ],
+      "edge_touch": false,
+      "output_size": [
+        30,
+        29
+      ],
+      "paste_position": [
+        1,
+        1
+      ]
+    }
+  ],
+  "edge_touch_frames": []
+}

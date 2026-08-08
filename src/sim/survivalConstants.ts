@@ -1,0 +1,23 @@
+export const HUNGER_INCREASE_PER_TICK = 0.04;
+export const SLEEP_INCREASE_PER_TICK = 0.025;
+
+export const HUNGER_BEHAVIOR_THRESHOLD = 60;
+export const SLEEP_BEHAVIOR_THRESHOLD = 70;
+
+export const FOOD_HUNGER_RECOVERY = 60;
+export const SLEEP_RECOVERY_PER_TICK = 1;
+
+export const FARM_GROWTH_TICKS_PER_STAGE = 500;
+export const FARM_WORK_TICKS = 10;
+export const FOOD_PER_HARVEST = 3;
+
+export const STORAGE_TILE_CAPACITY = 10;
+
+export const INITIAL_BED_COUNT = 3;
+export const INITIAL_FARM_PLOT_COUNT = 6;
+export const INITIAL_STORAGE_ZONE_COUNT = 1;
+export const INITIAL_STORAGE_TILE_COUNT = 6;
+export const INITIAL_FOOD_ITEM_COUNT = 1;
+export const INITIAL_FOOD_QUANTITY = 6;
+export const INITIAL_BUILD_WOOD_QUANTITY = 10;
+export const INITIAL_BUILD_STONE_QUANTITY = 8;
